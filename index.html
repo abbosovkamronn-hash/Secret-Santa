@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maxfiy Qorbobo — Yangi Yil 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snowflakes" id="snowflakes" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="badge">🎄 2027 YANGI YIL O'YINI</div>
+      <h1>Maxfiy Qorbobo</h1>
+      <p class="subtitle">
+        Sinfdoshlar o'rtasida maxfiy sovg'a ulashish platformasi. Ismingni tanla va kimga Qorbobo bo'lishingni bilib ol!
+      </p>
+    </header>
+
+    <section class="card">
+      <label for="studentSelect" class="label">Sinfdoshni tanlang:</label>
+      <div class="select-wrap">
+        <select id="studentSelect" class="select">
+          <option value="" disabled selected>-- Ro'yxatdan o'zingizni tanlang --</option>
+        </select>
+      </div>
+
+      <button id="drawBtn" class="btn-primary" type="button">
+        🎁 Kimga tushishini bilish
+      </button>
+
+      <div id="resultBox" class="result-box hidden">
+        <div class="result-label">Sizning Maxfiy Sovg'a oluvchingiz:</div>
+        <div id="receiverName" class="receiver-name"></div>
+        <div id="receiverMeta" class="receiver-meta"></div>
+        <p class="hint">Sovg'ani sir saqlang va Yangi Yil kayfiyatini ulashing! ✨</p>
+      </div>
+
+      <div class="actions-row">
+        <button id="resetAllBtn" class="btn-secondary" type="button">
+          🔄 Qayta aralashtirish (Yangi taqsimot)
+        </button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>❄️ Yangi Yilingiz muborak bo'lsin!</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
